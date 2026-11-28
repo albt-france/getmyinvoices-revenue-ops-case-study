@@ -1,0 +1,3 @@
+feature,rows,positives,share_flag_dated_after_snapshot,tpr,fpr,single_flag_auc,leak_flag
+last_cat_asof,56202,2724,0.0,0.0,0.0023,0.4989,false
+last_cat_leaky,56202,2724,0.9712,0.8792,0.0026,0.9383,true

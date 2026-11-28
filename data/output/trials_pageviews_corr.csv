@@ -1,0 +1,6 @@
+segment,corr_trials_pageviews,corr_organic_pageviews
+0-9,0.957,0.956
+10-49,0.679,0.694
+250+,0.729,0.748
+50-249,0.651,0.681
+all,0.946,0.956

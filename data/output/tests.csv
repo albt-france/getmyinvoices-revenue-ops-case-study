@@ -1,0 +1,37 @@
+test,passed,detail
+K01 lead_id unique after staging,true,92156 leads
+K02 trial_id unique,true,73739 trials
+K03 invoice_id unique after dedup,true,302086 invoices
+K04 subscription_id unique,true,17895 rows
+K05 account_id unique in CRM accounts,true,77739 accounts
+K06 every CRM trial kept in trial_facts,true,73739 trials
+Q01 lead countries normalised to 6 ISO codes,true,"FR,NL,ES,AT,DE,IT"
+Q02 reconciled subscription MRR = invoice MRR (max gap < 0.1 %),true,max gap 0.0
+Q03 MRR bridge balances every month,true,max diff 0.0
+Q04 funnel is monotone (visits >= leads >= trials >= activated >= paid),true,34 months
+Q05 rates between 0 and 1,true,"activation, conversion, churn"
+Q06 working-day table complete (36 months x 6 countries),true,216 rows
+Q07 product usage never negative,true,1334837 rows
+Q08 every paid trial has an invoice on its paid date,true,0 missing
+Q09 every data-quality check passes after the documented fixes,true,DQ01:pass DQ02:pass DQ03:pass DQ04:pass DQ05:pass DQ06:info DQ07:pass DQ08:pass DQ09:pass DQ10:pass
+"Q10 critical checks fail on the raw export (DQ03 duplicates, DQ04 annual MRR)",true,"DQ03,DQ04"
+"Q11 NRR and GRR plausible (0.7-1.2, GRR <= NRR)",true,last NRR 0.8996
+Q12 cohort retention is 100 % in month 0,true,12 cohorts
+R01 Eurostat: DE firms sending automatable e-invoices 2023 = 24.41 %,true,24.41
+R02 Eurostat: DE firms sending paper invoices 2023 = 90.12 %,true,90.12
+"R03 Eurostat: DE enterprises 2024 = 3,236,281",true,3236281
+R04 Wikipedia E-Rechnung pageviews peak = 547 in 2025-01,true,2025-01
+R05 UStG s14 / s27 Abs. 38 facts found in the official text,true,5 facts
+L01 legacy conversion_rate has two definitions (marketing vs sales differ > 10x),true,0.0052 vs 0.1638
+L02 legacy MRR is gross of VAT (> 10 % above net before Sep 2025) and inflated after,true,"pre 0.157, Oct-26 0.4703"
+"L03 legacy ""MRR churn"" equals logo churn and exceeds revenue churn",true,0.0159 vs revenue 0.0125
+"E1 demand wave found: DE trials >= 3x baseline exactly 2024-09..2025-01, tracks pageviews",true,"flagged 2024-09,2024-10,2024-11,2024-12,2025-01"
+"E2 Simpson found: only 2025Q1 flagged (raw YoY <= -4.5 pts, mix-adjusted >= -0.5 pts)",true,"raw -5.94 pts, adjusted 0.06 pts"
+"E3 billing export defect found from 2025-09 (none before), gap closed by the fix",true,"first 2025-09, Oct-26 overstatement 0.2736"
+"E4 leakage found: leaked feature dated after the snapshot, clean feature not",true,single-flag AUC 0.9383
+E5 activation gap partly size: segment-adjusted gap = 50-80 % of the raw gap,true,"21.47 pts raw, 14.4 pts adjusted"
+"E6 A/B: +2.5 to +5.5 pts significant in 0-49, CI includes 0 in 50+, no SRM",true,"0-49 3.79 pts [1.57, 6.0]"
+"E7 P017 outage found (only alert, week of 2026-02-09): invoices <= -60 %, tickets >= 3x, churn >= 1.5x",true,"inv -0.7998, tickets x4.31, churn x2.24"
+E8 Spain: CAC 2.3-4x Germany and payback > 24 months (worst of the established launches),true,"CAC x3.04, payback 37.6 months"
+"F1 false signal not escalated: Feb-2026 raw alert, per working day < 1 %, Feb-2025 also down",true,"raw -0.0402, per wd 0.0031"
+P1 no published cohort cell under 5 accounts,true,min 172

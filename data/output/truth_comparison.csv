@@ -1,0 +1,10 @@
+event_id,description,window,entity,expected,found_by_analysis,match
+E1,"e-invoicing demand wave: DE trials x3-x4 vs H1-2024 baseline, mostly 0-9 via organic",2024-09..2025-01,DE,2024-09..2025-01,"wave months 2024-09..2025-01 (5), peak x3.83",True
+E2,"Simpson: raw trial-to-paid conversion down ~6 pts YoY in Q1 2025, flat or up in every segment",2025-01..2025-03,all,2025Q1,"flagged ['2025Q1']; raw -5.94 pts, adjusted 0.06 pts",True
+E3,billing export: annual plans booked with MRR = annual amount + duplicated invoice ids,2025-09..2026-10,all,2025-09,first flag 2025-09; Oct-2026 overstatement 27.4%,True
+E4,"leakage: cancellation ticket logged after churn; AUC ~0.97 with it, ~0.72 without",2024-01..2026-10,churn model,0.97 / 0.72,"AUC with leak 0.962, without 0.708",True
+E5,>= 3 portals in 7 days: raw conversion gap inflated by company size,2024-01..2026-10,trials,0.55-0.75,"raw 21.47 pts, segment-adjusted 14.4 pts (logit AME 21.47 -> 13.73)",True
+E6,"A/B guided portal setup e-mail: +4 pts conversion in 0-9 and 10-49, null in 50+",2026-03-02..2026-05-31,trials 0-49,"+4 (0-49), 0 (50+)","0-49 3.79 pts [1.57, 6.0]; 50+ -1.43 pts",True
+E7,"Portal P017 outage: invoices -80 %, tickets x5, 60-day churn x2 for exposed accounts",2026-02-10..2026-03-05,P017,-80 % / x5 / x2,"P017 2026-02-09..2026-03-02; invoices -80%, tickets x4.31, churn x2.24",True
+E8,"Spain launch: CAC ~3x Germany, payback > 24 months",2026-04..2026-10,ES,~3 ; > 24,"CAC ES/DE x3.04, payback ES 37.6 months",True
+F1,false signal: Feb-2026 new MRR dip vs Jan is a working-day effect (per working day < 1 %),2026-02..2026-02,all,no,"raw -4.0%, per working day +0.3%, escalated: False",True

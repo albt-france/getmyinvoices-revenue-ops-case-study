@@ -1,0 +1,4 @@
+defect,issue,legacy_value_a,legacy_value_b,correct_value,fix
+D1,conversion_rate means paid/visits in marketing and paid/trials in sales,0.0053,0.1642,0.1616,"one definition: paid (billing) within trial end + 10 days / trials started, by trial cohort"
+D2,MRR includes 19 % German VAT (gross) and the raw billing export (annual plans x12),1796701.18,0.4703,1222003.0,MRR net of VAT from reconciled subscriptions (annual MRR = annual price / 12)
+D3,churn_rate labelled MRR churn but computed on accounts,0.0159,0.0159,0.0125,report both: logo churn (accounts) and revenue churn (churned MRR / start MRR)

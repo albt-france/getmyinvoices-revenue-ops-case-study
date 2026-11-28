@@ -1,0 +1,3 @@
+exposed,accounts,inv_per_week_pre,inv_per_week_during,inv_change,tickets_per_100_accounts_week_pre,tickets_per_100_accounts_week_during,ticket_ratio,churn_60d
+true,1876,92.34,18.49,-0.7998,4.094,17.475,4.27,0.0688
+false,7825,60.31,61.33,0.017,3.282,3.261,0.99,0.0307

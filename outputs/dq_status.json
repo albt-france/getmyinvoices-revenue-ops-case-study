@@ -1,0 +1,128 @@
+{
+ "label": "SIMULATED data, fictional scale",
+ "data_as_of": "2026-10",
+ "stage_evaluated": "fixed",
+ "exit_code": 0,
+ "overall_raw": "fail",
+ "overall_fixed": "pass",
+ "critical_failures_raw": [
+  "DQ03",
+  "DQ04",
+  "DQ11"
+ ],
+ "critical_failures_fixed": [],
+ "n_checks": 11,
+ "checks": [
+  {
+   "check_id": "DQ01",
+   "check_name": "lead_id unique",
+   "severity": "warning",
+   "n_bad_raw": 1382,
+   "n_bad_fixed": 0,
+   "status_raw": "fail",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ02",
+   "check_name": "country codes are ISO-2 (DE, AT, NL, FR, ES, IT)",
+   "severity": "warning",
+   "n_bad_raw": 3878,
+   "n_bad_fixed": 0,
+   "status_raw": "fail",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ03",
+   "check_name": "invoice_id unique",
+   "severity": "critical",
+   "n_bad_raw": 1992,
+   "n_bad_fixed": 0,
+   "status_raw": "fail",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ04",
+   "check_name": "subscription MRR matches the price grid (annual = 0.95 x list price)",
+   "severity": "critical",
+   "n_bad_raw": 235,
+   "n_bad_fixed": 0,
+   "status_raw": "fail",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ05",
+   "check_name": "trial_end = trial_start + 14 days",
+   "severity": "warning",
+   "n_bad_raw": 0,
+   "n_bad_fixed": 0,
+   "status_raw": "pass",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ06",
+   "check_name": "CRM converted flag agrees with billing (info: billing is the source of truth)",
+   "severity": "info",
+   "n_bad_raw": 612,
+   "n_bad_fixed": 612,
+   "status_raw": "info",
+   "status_fixed": "info"
+  },
+  {
+   "check_id": "DQ07",
+   "check_name": "every subscription has an account in the CRM",
+   "severity": "critical",
+   "n_bad_raw": 0,
+   "n_bad_fixed": 0,
+   "status_raw": "pass",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ08",
+   "check_name": "no negative invoice amounts",
+   "severity": "critical",
+   "n_bad_raw": 0,
+   "n_bad_fixed": 0,
+   "status_raw": "pass",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ09",
+   "check_name": "VAT = 19 % for DE, 0 (reverse charge) elsewhere",
+   "severity": "warning",
+   "n_bad_raw": 0,
+   "n_bad_fixed": 0,
+   "status_raw": "pass",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ10",
+   "check_name": "tickets dated on or before the export end (2026-10-31)",
+   "severity": "warning",
+   "n_bad_raw": 0,
+   "n_bad_fixed": 0,
+   "status_raw": "pass",
+   "status_fixed": "pass"
+  },
+  {
+   "check_id": "DQ11",
+   "check_name": "subscription MRR within 2 % of invoice MRR (months out of tolerance)",
+   "severity": "critical",
+   "n_bad_raw": 14,
+   "n_bad_fixed": 0,
+   "status_raw": "fail",
+   "status_fixed": "pass"
+  }
+ ],
+ "reconciliation": {
+  "latest_month": "2026-10",
+  "mrr_reported_eur": 1556319.4,
+  "mrr_reconciled_eur": 1222003.0,
+  "mrr_from_invoices_eur": 1222003.0,
+  "overstatement_pct": 27.4,
+  "overstatement_eur": 334316.4,
+  "first_month_out_of_tolerance": "2025-09",
+  "first_flag_month": "2025-09",
+  "duplicated_invoice_ids": 1992,
+  "max_gap_after_fix": 0.0
+ }
+}

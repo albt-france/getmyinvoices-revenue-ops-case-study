@@ -1,0 +1,46 @@
+{
+ "billing_invoices.csv": {
+  "rows": 304078,
+  "sha1": "dd1368968147"
+ },
+ "churn_events.csv": {
+  "rows": 4303,
+  "sha1": "2059226db0ba"
+ },
+ "crm_accounts.csv": {
+  "rows": 77739,
+  "sha1": "88ee813c0b3d"
+ },
+ "crm_leads.csv": {
+  "rows": 93538,
+  "sha1": "e40620763aa0"
+ },
+ "crm_trials.csv": {
+  "rows": 73739,
+  "sha1": "806f08ac9609"
+ },
+ "legacy_kpi_report.csv": {
+  "rows": 238,
+  "sha1": "d3f75ecf4912"
+ },
+ "marketing_spend.csv": {
+  "rows": 21680,
+  "sha1": "17905a6f8311"
+ },
+ "portal_connections.csv": {
+  "rows": 96540,
+  "sha1": "c861bbb19b54"
+ },
+ "product_weekly.csv": {
+  "rows": 1334837,
+  "sha1": "dd4adb692422"
+ },
+ "subscriptions.csv": {
+  "rows": 17895,
+  "sha1": "078f30167221"
+ },
+ "support_tickets.csv": {
+  "rows": 48735,
+  "sha1": "39092910d10c"
+ }
+}

@@ -1,0 +1,4 @@
+model,auc_test,n_train,n_test,positives_test
+with leaked feature (last ticket category after the label window),0.962,36088,20114,969
+without it (last ticket category as of the snapshot),0.708,36088,20114,969
+"baseline: usage, plan and segment only",0.706,36088,20114,969

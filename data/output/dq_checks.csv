@@ -1,0 +1,11 @@
+check_id,check_name,severity,n_bad_raw,n_bad_fixed,status_raw,status_fixed
+DQ01,lead_id unique,warning,1382,0,fail,pass
+DQ02,"country codes are ISO-2 (DE, AT, NL, FR, ES, IT)",warning,3878,0,fail,pass
+DQ03,invoice_id unique,critical,1992,0,fail,pass
+DQ04,subscription MRR matches the price grid (annual = 0.95 x list price),critical,235,0,fail,pass
+DQ05,trial_end = trial_start + 14 days,warning,0,0,pass,pass
+DQ06,CRM converted flag agrees with billing (info: billing is the source of truth),info,612,612,info,info
+DQ07,every subscription has an account in the CRM,critical,0,0,pass,pass
+DQ08,no negative invoice amounts,critical,0,0,pass,pass
+DQ09,"VAT = 19 % for DE, 0 (reverse charge) elsewhere",warning,0,0,pass,pass
+DQ10,tickets dated on or before the export end (2026-10-31),warning,0,0,pass,pass

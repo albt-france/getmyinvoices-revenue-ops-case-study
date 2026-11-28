@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GetMyInvoices: why trial-to-paid really moved, and what to fix first</title>
+<style>
+:root { color-scheme: light; --bg:#EBE8E1; --card:#FFFFFF; --ink:#1F1F1E; --muted:#5A564E; --accent:#1F4E79; --line:#DDD8CC; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg:#141413; --card:#1F1E1C; --ink:#F0EFEC; --muted:#C3C2B7; --accent:#7FB0E6; --line:#36342F; } }
+:root[data-theme="dark"] { color-scheme: dark; --bg:#141413; --card:#1F1E1C; --ink:#F0EFEC; --muted:#C3C2B7; --accent:#7FB0E6; --line:#36342F; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Segoe UI', Arial, sans-serif; background:var(--bg); color:var(--ink); }
+main { max-width:760px; margin:0 auto; padding:56px 16px 32px; }
+h1 { font-size:30px; line-height:1.2; margin:0 0 12px; }
+p { font-size:16px; line-height:1.5; color:var(--muted); }
+.buttons { display:flex; gap:12px; flex-wrap:wrap; margin:28px 0; }
+a.btn { display:inline-block; padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:600; font-size:16px; }
+a.primary { background:var(--accent); color:var(--bg); }
+a.secondary { background:var(--card); color:var(--accent); border:1px solid var(--line); }
+ul { color:var(--muted); line-height:1.6; padding-left:20px; }
+footer { margin-top:40px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>GetMyInvoices: why trial-to-paid really moved, and what to fix first</h1>
+<p>What really moved trial-to-paid, retention and MRR in an invoice-collection SaaS during the German e-invoicing wave, which reported numbers are wrong, and which three actions come first. Real public data (Eurostat, Wikimedia pageviews, German VAT law, the GetMyInvoices price list) plus a simulated, fictional-scale account base, labelled as such on every visual.</p>
+<div class="buttons">
+<a class="btn primary" href="report/GetMyInvoices_RevOps_Case_Study.pdf">Read the report (PDF)</a>
+<a class="btn secondary" href="dashboard/">Open the interactive dashboard</a>
+</div>
+<ul>
+<li>Q1 2025 conversion: -5.9 pts raw, but +0.1 pts at the 2024 segment mix: the deadline wave brought micro firms (simulated).</li>
+<li>Reported MRR is 27.4% too high in Oct 2026: since Sep 2025 new annual plans are exported as monthly (simulated).</li>
+<li>Fix first: guided portal setup for 0-49 staff (+3.8 pts in an A/B), the billing export, connector alerting: €38,580 MRR at stake (simulated).</li>
+</ul>
+<footer>Independent case study based on public data · not affiliated with or endorsed by GetMyInvoices</footer>
+</main>
+</body>
+</html>
